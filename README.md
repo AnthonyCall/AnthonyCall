@@ -1,20 +1,27 @@
-<h1>Hi, I'm Anthony! A college student, studying Cybersecurity! <br/><a href="https://github.com/joshmadakor1">Programmer</a>, <a href="https://www.linkedin.com/in/joshmadakor/">Cybersecurity Professional</a>, <a href="https://www.youtube.com/c/joshmadakor">YouTuber</a></h1>
+# Anthony Callender
 
-<h2>👨‍💻 Software Development Projects:</h2>
+Computer Science Student | CompTIA Security+ Certified
 
-- <b>Data Structures and Algorithms Practice (AlgoExpert)</b>
-  - [Praciting DS & Algos in Python](https://github.com/joshmadakor1/Algorithms-Practice)
-- <b>Full Stack Web App (React, NodeJS, Azure, and Machine Learning Components)</b>
-  - [Image Analysis Middleware](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964) <b><i>(Potentially NSFW)</b></i>
-- <b>PowerShell</b>
-  - [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/joshmadakor1/Sentinel-Lab)
-  - [JWipe (Disk Wiping Utility)](https://github.com/joshmadakor1/Jwipe.PowerShell)
-  - [Active Directory Bulk User Creation](https://github.com/joshmadakor1/AD_PS)
-  - [FIM (File Integrity Monitor)](https://github.com/joshmadakor1/PowerShell-Integrity-FIM)
-- <b>C# (.NET Desktop Applications)</b>
-  - [Ransomware Proof of Concept (Encrypter)](https://github.com/joshmadakor1/EncrypterPOC)
-  - [Ransomware Proof of Concept (Decrypter)](https://github.com/joshmadakor1/DecrypterPOC)
-  - [Keylogger with Email Capability](https://github.com/joshmadakor1/Key-Logger-With-Email)
-- <b>Python</b>
-  - [Package Delivery Application (Datastructures and Algorithms Demo)](https://github.com/joshmadakor1/Package-Delivery-Pathfinding-Algorithm)
+## About Me
 
+I am a Computer Science student focused on defensive cybersecurity, with interests in security operations, incident response, and threat detection. I am developing practical technical skills through hands-on learning and security projects.
+
+## Certification
+
+- CompTIA Security+
+
+## Areas of Interest
+
+- Security operations (SOC)
+- Incident response
+- Threat detection and analysis
+- Security information and event management (SIEM)
+
+## Currently Learning
+
+- Python programming and security automation
+- Log analysis and incident investigation
+
+## Portfolio
+
+I am building a portfolio of original cybersecurity projects focused on practical defensive security skills. Projects will be added as they are completed and documented.
