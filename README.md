@@ -1,10 +1,17 @@
-<p align="center"><img src="assets/phantom-banner.svg" alt="Anthony Callender | Computer Science | Defensive Cybersecurity" width="900"></p>
+<p align="center"><img src="assets/royal-dashboard.svg" alt="Anthony Callender | Computer Science | Defensive Cybersecurity" width="900"></p>
 <p align="center"><img src="assets/phantom-roster.svg" alt="Phantom Thieves: Joker, Mona, Skull, Panther, Fox, Queen, Oracle, Noir, Crow and Violet" width="900"></p>
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1200&amp;color=D70926&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Investigate.+Analyze.+Defend.;Computer+Science+Student;CompTIA+Security%2B+Certified" alt="Investigate. Analyze. Defend."></p>
 
 ![01 Profile](assets/menu-1.svg)
 
 Computer Science student focused on defensive cybersecurity, security operations, incident response and threat detection.
+
+| Status | Current focus |
+| :--- | :--- |
+| Education | Computer Science |
+| Credential | CompTIA Security+ |
+| Training | Harvard CS50P |
+| Portfolio | Original projects in development |
 
 ![02 Credentials](assets/menu-2.svg)
 
@@ -26,6 +33,8 @@ Computer Science student focused on defensive cybersecurity, security operations
 Original cybersecurity projects will be published here as they are completed and documented.
 
 ![06 Current objectives](assets/menu-6.svg)
+
+![Career mission status](assets/royal-missions.svg)
 
 - [x] Earn CompTIA Security+
 - [ ] Complete Harvard CS50P
