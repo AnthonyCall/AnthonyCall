@@ -1,52 +1,47 @@
-<p align="center"><img src="assets/royal-dashboard.svg" alt="Anthony Callender | Computer Science | Defensive Cybersecurity" width="900"></p>
-<p align="center"><img src="assets/phantom-roster.svg" alt="Phantom Thieves: Joker, Mona, Skull, Panther, Fox, Queen, Oracle, Noir, Crow and Violet" width="900"></p>
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1200&amp;color=D70926&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Investigate.+Analyze.+Defend.;Computer+Science+Student;CompTIA+Security%2B+Certified" alt="Investigate. Analyze. Defend."></p>
+<p align="center"><img src="https://media1.tenor.com/m/jsjCrxylEIkAAAAd/persona-5-joker.gif" width="700" alt="Joker overlooking the city"></p>
 
-<p align="center"><img src="https://media1.tenor.com/m/qM-vsdH6-2YAAAAd/all-out-attack-joker-all-out-attack.gif" alt="Persona 5 Joker All-Out Attack animation" width="498"></p>
-<p align="center"><sub>Persona 5 animation via Tenor | ATLUS / SEGA</sub></p>
+<h1 align="center">Anthony Callender</h1>
+<p align="center">Computer Science • Defensive Cybersecurity • Security+</p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;color=D70926&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Investigate.+Analyze.+Defend." alt="Investigate. Analyze. Defend."></p>
 
-![01 Profile](assets/menu-1.svg)
+## 01 / About Me
 
-Computer Science student focused on defensive cybersecurity, security operations, incident response and threat detection.
+I'm a Computer Science student and CompTIA Security+ certified aspiring cybersecurity professional.
 
-| Status | Current focus |
-| :--- | :--- |
-| Education | Computer Science |
-| Credential | CompTIA Security+ |
-| Training | Harvard CS50P |
-| Portfolio | Original projects in development |
+My interests include security operations, incident response, threat detection, and security automation. I'm currently developing my technical skills through Python, Harvard CS50P, and hands-on cybersecurity training.
 
-![02 Credentials](assets/menu-2.svg)
+My long-term goal is to bridge cybersecurity, technology, and business leadership.
 
-![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-D70926?style=for-the-badge)
+## 02 / Credentials & Achievements
 
-![03 Technical development](assets/menu-3.svg)
+![Security+](https://img.shields.io/badge/CompTIA-Security%2B-D70926?style=for-the-badge)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-Top%206%25-171717?style=for-the-badge&logo=tryhackme&logoColor=white)
 
-![Python](https://img.shields.io/badge/Python-Learning-171717?style=for-the-badge&logo=python&logoColor=white)
-![CS50P](https://img.shields.io/badge/Harvard_CS50P-In_Progress-D70926?style=for-the-badge)
+## 03 / Technical Arsenal
 
-![04 Security interests](assets/menu-4.svg)
+![Python](https://img.shields.io/badge/Python-Learning-D70926?style=for-the-badge&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-171717?style=for-the-badge&logo=linux&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white)
+![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-171717?style=for-the-badge&logo=windows-terminal&logoColor=white)
 
-- Security operations and SIEM
-- Incident response
-- Threat detection and analysis
+## 04 / Activity
 
-![05 Portfolio](assets/menu-5.svg)
+<p align="center"><img src="https://streak-stats.demolab.com/?user=AnthonyCall&amp;theme=highcontrast&amp;hide_border=true&amp;background=000000&amp;ring=D70926&amp;fire=D70926&amp;currStreakLabel=D70926&amp;currStreakNum=FFFFFF" alt="GitHub contribution streak"></p>
 
-Original cybersecurity projects will be published here as they are completed and documented.
-
-![06 Current objectives](assets/menu-6.svg)
-
-![Career mission status](assets/royal-missions.svg)
+## 05 / Current Missions
 
 - [x] Earn CompTIA Security+
 - [ ] Complete Harvard CS50P
-- [ ] Build two original cybersecurity projects
+- [ ] Build original cybersecurity projects
 - [ ] Earn CompTIA CySA+
-- [ ] Gain relevant professional experience
+- [ ] Secure relevant professional experience
 - [ ] Complete Computer Science degree
 
----
+## 06 / Contact
 
-<p align="center"><strong>INVESTIGATE. ANALYZE. DEFEND.</strong></p>
-<p align="center"><sub>Personal portfolio inspired by Persona 5 Royal.</sub></p>
+[![Email](https://img.shields.io/badge/Email-D70926?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amcjlp@gmail.com)
+
+<p align="center"><img src="https://media1.tenor.com/m/AIOb-Iqr9xsAAAAd/persona-persona5.gif" width="220" alt="Take Your Time"></p>
+<p align="center"><sub>Persona 5 artwork: ATLUS / SEGA. GIFs via Tenor.</sub></p>
+
+<!-- Based on GPRM https://gprm.itsvg.in -->
