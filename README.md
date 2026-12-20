@@ -1,33 +1,40 @@
-<p align="center"><img src="assets/phantom-banner.svg" alt="Anthony Callender | Computer Science | Defensive Cybersecurity | Security+ Certified" width="900"></p>
+<p align="center"><img src="assets/phantom-banner.svg" alt="Anthony Callender | Computer Science | Defensive Cybersecurity" width="900"></p>
+<p align="center"><img src="assets/phantom-roster.svg" alt="Phantom Thieves: Joker, Mona, Skull, Panther, Fox, Queen, Oracle, Noir, Crow and Violet" width="900"></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1200&amp;color=D70926&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Investigate.+Analyze.+Defend.;Computer+Science+Student;CompTIA+Security%2B+Certified" alt="Investigate. Analyze. Defend."></p>
 
-## 01 / PROFILE
+![01 Profile](assets/menu-1.svg)
 
-Computer Science student focused on defensive cybersecurity, security operations, incident response and threat detection. Building practical skills through hands-on learning and original projects.
+Computer Science student focused on defensive cybersecurity, security operations, incident response and threat detection.
 
-## 02 / CREDENTIALS
+![02 Credentials](assets/menu-2.svg)
 
 ![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-D70926?style=for-the-badge)
 
-## 03 / CURRENT OBJECTIVES
+![03 Technical development](assets/menu-3.svg)
 
 ![Python](https://img.shields.io/badge/Python-Learning-171717?style=for-the-badge&logo=python&logoColor=white)
 ![CS50P](https://img.shields.io/badge/Harvard_CS50P-In_Progress-D70926?style=for-the-badge)
 
-- Develop practical Python programming skills.
-- Explore security automation and log analysis.
-- Build original defensive cybersecurity projects.
+![04 Security interests](assets/menu-4.svg)
 
-## 04 / SECURITY INTERESTS
+- Security operations and SIEM
+- Incident response
+- Threat detection and analysis
 
-![SOC](https://img.shields.io/badge/Security_Operations-171717?style=flat-square)
-![Incident Response](https://img.shields.io/badge/Incident_Response-D70926?style=flat-square)
-![Threat Detection](https://img.shields.io/badge/Threat_Detection-171717?style=flat-square)
-![SIEM](https://img.shields.io/badge/SIEM-D70926?style=flat-square)
+![05 Portfolio](assets/menu-5.svg)
 
-## 05 / PORTFOLIO
+Original cybersecurity projects will be published here as they are completed and documented.
 
-Currently developing my first original cybersecurity project. Completed projects will include documentation, technical decisions and demonstrations.
+![06 Current objectives](assets/menu-6.svg)
+
+- [x] Earn CompTIA Security+
+- [ ] Complete Harvard CS50P
+- [ ] Build two original cybersecurity projects
+- [ ] Earn CompTIA CySA+
+- [ ] Gain relevant professional experience
+- [ ] Complete Computer Science degree
 
 ---
 
 <p align="center"><strong>INVESTIGATE. ANALYZE. DEFEND.</strong></p>
+<p align="center"><sub>Personal portfolio inspired by Persona 5 Royal.</sub></p>
