@@ -1,27 +1,33 @@
-# Anthony Callender
+<p align="center"><img src="assets/phantom-banner.svg" alt="Anthony Callender | Computer Science | Defensive Cybersecurity | Security+ Certified" width="900"></p>
 
-Computer Science Student | CompTIA Security+ Certified
+## 01 / PROFILE
 
-## About Me
+Computer Science student focused on defensive cybersecurity, security operations, incident response and threat detection. Building practical skills through hands-on learning and original projects.
 
-I am a Computer Science student focused on defensive cybersecurity, with interests in security operations, incident response, and threat detection. I am developing practical technical skills through hands-on learning and security projects.
+## 02 / CREDENTIALS
 
-## Certification
+![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-D70926?style=for-the-badge)
 
-- CompTIA Security+
+## 03 / CURRENT OBJECTIVES
 
-## Areas of Interest
+![Python](https://img.shields.io/badge/Python-Learning-171717?style=for-the-badge&logo=python&logoColor=white)
+![CS50P](https://img.shields.io/badge/Harvard_CS50P-In_Progress-D70926?style=for-the-badge)
 
-- Security operations (SOC)
-- Incident response
-- Threat detection and analysis
-- Security information and event management (SIEM)
+- Develop practical Python programming skills.
+- Explore security automation and log analysis.
+- Build original defensive cybersecurity projects.
 
-## Currently Learning
+## 04 / SECURITY INTERESTS
 
-- Python programming and security automation
-- Log analysis and incident investigation
+![SOC](https://img.shields.io/badge/Security_Operations-171717?style=flat-square)
+![Incident Response](https://img.shields.io/badge/Incident_Response-D70926?style=flat-square)
+![Threat Detection](https://img.shields.io/badge/Threat_Detection-171717?style=flat-square)
+![SIEM](https://img.shields.io/badge/SIEM-D70926?style=flat-square)
 
-## Portfolio
+## 05 / PORTFOLIO
 
-I am building a portfolio of original cybersecurity projects focused on practical defensive security skills. Projects will be added as they are completed and documented.
+Currently developing my first original cybersecurity project. Completed projects will include documentation, technical decisions and demonstrations.
+
+---
+
+<p align="center"><strong>INVESTIGATE. ANALYZE. DEFEND.</strong></p>
