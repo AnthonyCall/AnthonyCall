@@ -2,6 +2,9 @@
 <p align="center"><img src="assets/phantom-roster.svg" alt="Phantom Thieves: Joker, Mona, Skull, Panther, Fox, Queen, Oracle, Noir, Crow and Violet" width="900"></p>
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1200&amp;color=D70926&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Investigate.+Analyze.+Defend.;Computer+Science+Student;CompTIA+Security%2B+Certified" alt="Investigate. Analyze. Defend."></p>
 
+<p align="center"><img src="https://media1.tenor.com/m/qM-vsdH6-2YAAAAd/all-out-attack-joker-all-out-attack.gif" alt="Persona 5 Joker All-Out Attack animation" width="498"></p>
+<p align="center"><sub>Persona 5 animation via Tenor | ATLUS / SEGA</sub></p>
+
 ![01 Profile](assets/menu-1.svg)
 
 Computer Science student focused on defensive cybersecurity, security operations, incident response and threat detection.
